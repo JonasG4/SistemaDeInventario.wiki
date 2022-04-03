@@ -1,21 +1,17 @@
-# 🗄️📂 SISTEMA DE GESTIÓN DE INVENTARIO - MUBLERIA PÉREZ
-
-###  🖥️ Softwares requeridos
+#  🖥️ Softwares requeridos
 - [NodeJs](https://github.com/JonasG4/SistemaDeInventario/edit/master/README.md#-nodejs) 
 - [PostgreSQL](https://github.com/JonasG4/SistemaDeInventario/edit/master/README.md#-postgresql)
 
----
-### 🟢 NODEJS
-#### 📥 __Descargar Instalador__
+## 🟢 NODEJS
+### 📥 __Descargar Instalador__
 Es necesario que todos tengamos la misma versión de *NodeJs* para evitar errores, entonces usaremos la versión `Node v16.14.2` que es la más estable actualmente. Sino lo tienen instalado será necesario que lo [descarguen aqui](https://nodejs.org/es/download/ "Ir al sitio oficial de NodeJs") si ya lo tienen instalado puden verificar usando el comando `node --version` si es un versión inferior deben actualizarlo descargando la version `Node v16.14.2` y reinstalándolo. 
 
----
-### 🐘 __POSTGRESQL__
-#### 📥 __Descargar Instalador__
+## 🐘 __POSTGRESQL__
+### 📥 __Descargar Instalador__
 Usaremos la version `psql v14.2` la cual pueden conseguir descargando el [instalador aqui](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads "Click para descargar").
 Una vez descargado usen [éste tutorial](https://www.youtube.com/watch?v=cHGaDfzJyY4) para instalarlo. En ese video se usa la version `psql v11.15` pero ustedes utilizen la version `psql 14.2` los pasos de instalación son los mismos. Otra diferencia es el **pgAdmin4** que es la interfaz gráfica de postgres. A él le abre en el navegador, pero debido a la versión ahora se ejecuta como programa. **No olviden la contraseña que colocarán en el instalador, ya que sera necesaria para que ingresen a su servidor localhost**
 
-#### ⌨️ __Agregar Postgres al path del sistema__
+### ⌨️ __Agregar Postgres al path del sistema__
 1. Copien esta direccion de carpeta. 
 ```console
 C:\Program Files\PostgreSQL\14\bin
@@ -46,14 +42,13 @@ psql -U postgres
 ```
 **Si les aparece la siguiente linea asi `postgres=#` significa que todo funciona correctamente.**
 
----
-### 💡 Software recomendados (OPCIONALES)
-#### 📬 POSTMAN como alternativa a RESTMAN
+# 💡 Softwares recomendados
+### 📬 POSTMAN como alternativa a RESTMAN
 Si ya tienen **RESTMAN** y se sienten cómodo usandolo entonces no es necesario que instalen **POSTMAN** 
-##### 📥 __Descargar Instalador__
+### 📥 __Descargar Instalador__
 - [Ir al sitio oficial](https://www.postman.com/downloads/ "Click para ir al sitio oficial")
 
-#### 🧩 Extensiones para Visual Studio Code
+# 🧩 Extensiones para Visual Studio Code
 - Para React
   - [Snnipets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 - Para Tailwinds
@@ -63,7 +58,7 @@ Si ya tienen **RESTMAN** y se sienten cómodo usandolo entonces no es necesario 
   - [Npm IntellinSense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense): Te da sugiere dependencias instaladas al usar `require`
   - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) : Para indentar el codigo
 
-### 📖 Documentación
+# 📖 Documentación
 - [React](https://es.reactjs.org/docs/hello-world.html)
 - [Tailwinds](https://tailwindcss.com/docs/installation)
 - [Postgres](https://www.postgresql.org/docs/current/index.html)
