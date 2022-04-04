@@ -57,8 +57,3 @@ Si ya tienen **RESTMAN** y se sienten cómodo usandolo entonces no es necesario 
   - [CodeSnap](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap) : Para tomar capturas bonitas de código
   - [Npm IntellinSense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense): Te da sugiere dependencias instaladas al usar `require`
   - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) : Para indentar el codigo
-
-# 📖 Documentación
-- [React](https://es.reactjs.org/docs/hello-world.html)
-- [Tailwinds](https://tailwindcss.com/docs/installation)
-- [Postgres](https://www.postgresql.org/docs/current/index.html)
